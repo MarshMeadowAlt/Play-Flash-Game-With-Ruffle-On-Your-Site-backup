@@ -2,10 +2,6 @@
 
 ---
 
-> **Backup/clone of [MarshMeadow/Play-Flash-Game-With-Ruffle-On-Your-Site](https://github.com/MarshMeadow/Play-Flash-Game-With-Ruffle-On-Your-Site)** — mirrored copy for archival; development happens on the original repo.
-
----
-
 ```md
 # 🎮 Play Flash Games With Ruffle On Your Site
 
